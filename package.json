@@ -67,7 +67,7 @@
     "ts-node": "^10.9.1",
     "tsconfig-paths": "^4.0.0",
     "vitest": "^3.0.7",
-    "zx": "^8.1.2"
+    "zx": "^8.8.5"
   },
   "resolutions": {
     "@aws-sdk/client-sts/fast-xml-parser": ">=4.2.5",
