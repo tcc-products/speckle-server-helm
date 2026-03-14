@@ -38,8 +38,8 @@
   ],
   "dependencies": {
     "dayjs": "^1.11.13",
-    "lodash": "^4.17.21",
-    "lodash-es": "^4.17.21",
+    "lodash": "^4.17.23",
+    "lodash-es": "^4.17.23",
     "nanoid": "^5.1.5",
     "true-myth": "^8.5.0",
     "type-fest": "^3.11.1"
