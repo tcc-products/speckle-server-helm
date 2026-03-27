@@ -48,7 +48,7 @@
   },
   "dependencies": {
     "@apollo/client": "^3.7.0",
-    "@apollo/server": "^4.11.0",
+    "@apollo/server": "^5.5.0",
     "@aws-sdk/client-s3": "^3.276.0",
     "@aws-sdk/lib-storage": "^3.100.0",
     "@aws-sdk/s3-request-presigner": "3.352.0",
@@ -111,7 +111,7 @@
     "netmask": "^2.0.2",
     "node-cron": "^3.0.2",
     "node-machine-id": "^1.1.12",
-    "nodemailer": "^6.5.0",
+    "nodemailer": "^8.0.4",
     "openid-client": "^5.1.7",
     "passport": "^0.6.0",
     "passport-azure-ad": "^4.3.4",
